@@ -1,0 +1,8 @@
+id: power_infra
+name: Cycling Infrastructure
+version: '1'
+author: Jean-BaptisteC
+icon:
+description: |
+  Plugin to add ability to edit power features
+experimental: false
